@@ -34,6 +34,11 @@
   <img alt="Skills: Python, Java, JavaScript, TypeScript, C, C++, R, SQL, MATLAB, HTML/CSS, React, Next.js, Node.js, Tailwind CSS, Git, VS Code, Linux, Docker, Jira, Figma, Supabase, Auth0, Vercel, Tableau, Power BI, Excel" src="./assets/skills-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reneechiang/reneechiang/output/activity-dark.svg">
+  <img alt="My GitHub contributions over the past year" src="https://raw.githubusercontent.com/reneechiang/reneechiang/output/activity-light.svg" width="100%">
+</picture>
+
 <p align="center">
 <a href="https://www.linkedin.com/in/reneewchiang">
   <picture>
@@ -53,4 +58,4 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <img alt="Thanks for visiting! Come back soon." src="./assets/footer-light.svg" width="100%">
-</picture>
+  </picture>
