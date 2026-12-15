@@ -1,0 +1,34 @@
+name: Update activity graph
+
+on:
+  schedule:
+    - cron: "17 12 * * *" # every day (12:17 UTC)
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+  push:
+    branches: [main] # also runs whenever you push to main
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the graph
+        run: python3 scripts/activity.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # The images go on a separate branch called "output",
+      # so these daily updates don't fill up your main commit history.
+      - name: Save the images to the output branch
+        run: |
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Update activity graph"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output
