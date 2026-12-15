@@ -14,9 +14,19 @@
 </picture>
 
 <p align="center">
-  <a href="https://devpost.com/software/lunalens"><b>MOONSHOT.exe on Devpost</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/jacobArquiza/RoRadar"><b>RORADAR.exe on GitHub</b></a>
+<a href="https://devpost.com/software/lunalens">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-moonshot-dark.svg">
+    <img alt="MOONSHOT.exe on Devpost" src="./assets/btn-moonshot-light.svg" height="46">
+  </picture>
+</a>
+&nbsp;
+<a href="https://github.com/jacobArquiza/RoRadar">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-roradar-dark.svg">
+    <img alt="RORADAR.exe on GitHub" src="./assets/btn-roradar-light.svg" height="46">
+  </picture>
+</a>
 </p>
 
 <picture>
