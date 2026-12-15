@@ -18,3 +18,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/jacobArquiza/RoRadar"><b>RORADAR.exe on GitHub</b></a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+  <img alt="Skills: Python, Java, JavaScript, TypeScript, C, C++, R, SQL, MATLAB, HTML/CSS, React, Next.js, Node.js, Tailwind CSS, Git, VS Code, Linux, Docker, Jira, Figma, Supabase, Auth0, Vercel, Tableau, Power BI, Excel" src="./assets/skills-light.svg" width="100%">
+</picture>
