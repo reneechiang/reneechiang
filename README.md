@@ -23,24 +23,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
   <img alt="Skills: Python, Java, JavaScript, TypeScript, C, C++, R, SQL, MATLAB, HTML/CSS, React, Next.js, Node.js, Tailwind CSS, Git, VS Code, Linux, Docker, Jira, Figma, Supabase, Auth0, Vercel, Tableau, Power BI, Excel" src="./assets/skills-light.svg" width="100%">
 </picture>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/reneewchiang">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg">
-    <img alt="LinkedIn" src="./assets/btn-linkedin-light.svg" height="46">
-  </picture>
-</a>
-&nbsp;
-<a href="mailto:eenerwc@outlook.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg">
-    <img alt="Email eenerwc@outlook.com" src="./assets/btn-email-light.svg" height="46">
-  </picture>
-</a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img alt="Thanks for visiting! Come back soon." src="./assets/footer-light.svg" width="100%">
-</picture>
